@@ -1,0 +1,1 @@
+Proyecto abandonado qe no supo tener la valoracion qe debia XD
